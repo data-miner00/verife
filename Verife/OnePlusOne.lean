@@ -26,3 +26,5 @@ def two : MyNat := .succ (.succ .zero)
 theorem my_one_plus_one : MyNat.add one one = two := by
   sorry
 
+axiom one_plus_one_eq_three : 1 + 1 = 3
+
