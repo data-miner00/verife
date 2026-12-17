@@ -1,0 +1,7 @@
+name = "verife"
+version = "0.1.0"
+defaultTargets = ["Verife"]
+
+[[lean_lib]]
+name = "Verife"
+
